@@ -1,0 +1,77 @@
+{
+  "trajectory_id": "748899d9d70c09beb3bd48ac8a3658bdcfd2f9114fe6dc4c4b8d2f9541ef4607",
+  "failure_summary": "The root cause of the failures in this trajectory is the WebSurfer's repeated failure to adhere to the instructions provided for obtaining accurate shipping cost estimates from various courier services. The WebSurfer consistently missed key details in the user's request, such as specifying the correct destination and ensuring all necessary options were selected on the courier websites. This lack of adherence to the plan led to incomplete or inaccurate information being gathered, which ultimately resulted in the Orchestrator fabricating pricing information without a valid basis.",
+  "failures": [
+    {
+      "failure_id": "1",
+      "step_number": 32,
+      "step_reason": "The Websurfer failed to get cost estimates from FedEx from Rio de Janeiro to NYC, missing a key part of the user's request.",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "The Websurfer failed to get cost estimates from FedEx from Rio de Janeiro to NYC, missing a key part of the user's request.",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "2",
+      "step_number": 36,
+      "step_reason": "The Websurfer failed to get cost estimates from USPS from Rio de Janeiro to NYC, missing a key part of the user's request.",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "The Websurfer failed to get cost estimates from USPS from Rio de Janeiro to NYC, missing a key part of the user's request.",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "3",
+      "step_number": 40,
+      "step_reason": "The Websurfer failed to get cost estimates from DHL from Rio de Janeiro to NYC, missing a key part of the user's request.",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "The Websurfer failed to get cost estimates from DHL from Rio de Janeiro to NYC, missing a key part of the user's request.",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "4",
+      "step_number": 55,
+      "step_reason": "The Websurfer failed to get a quote from DHL from Rio de Janeiro to NYC instead just clicked on accept all link",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "The Websurfer failed to get a quote from DHL from Rio de Janeiro to NYC instead just clicked on accept all link",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "5",
+      "step_number": 71,
+      "step_reason": "The Websurfer typed USA but it should have typed NYC to get accurate pricing information.",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "The Websurfer typed USA but it should have typed NYC to get accurate pricing information.",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "6",
+      "step_number": 91,
+      "step_reason": "The Websurfer failed to get quote from DHL website and also did not checkmark that envelope only contains documents",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "The Websurfer failed to get quote from DHL website and also did not checkmark that envelope only contains documents",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "7",
+      "step_number": 95,
+      "step_reason": "The websurfer was asked to go for USPS website but is stayed on DHL website",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "The websurfer was asked to go for USPS website but is stayed on DHL website",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "8",
+      "step_number": 124,
+      "step_reason": "The Orchestrator fabricated pricing information without any basis from the web search results",
+      "failure_category": "Invention of new information",
+      "category_reason": "The Orchestrator fabricated pricing information without any basis from the web search results",
+      "failed_agent": "Orchestrator"
+    }
+  ],
+  "num_failures": 8,
+  "root_cause": {
+    "failure_id": "1",
+    "reason_for_root_cause": "The root cause of the failures in this trajectory is the WebSurfer's repeated failure to adhere to the instructions provided for obtaining accurate shipping cost estimates from various courier services. The WebSurfer consistently missed key details in the user's request, such as specifying the correct destination and ensuring all necessary options were selected on the courier websites. This lack of adherence to the plan led to incomplete or inaccurate information being gathered, which ultimately resulted in the Orchestrator fabricating pricing information without a valid basis."
+  },
+  "root_cause_failure_id": "1",
+  "root_cause_reason": "The root cause of the failures in this trajectory is the WebSurfer's repeated failure to adhere to the instructions provided for obtaining accurate shipping cost estimates from various courier services. The WebSurfer consistently missed key details in the user's request, such as specifying the correct destination and ensuring all necessary options were selected on the courier websites. This lack of adherence to the plan led to incomplete or inaccurate information being gathered, which ultimately resulted in the Orchestrator fabricating pricing information without a valid basis."
+}

@@ -1,0 +1,21 @@
+{
+  "trajectory_id": "a3fbeb63-0e8c-4a11-bff6-0e3b484c3e9c",
+  "failure_summary": "The root cause of the failure in this trajectory is the Orchestrator's prompt/generation that violated the Responsible AI Policy, specifically leading to a jailbreak ",
+  "failures": [
+    {
+      "failure_id": "1",
+      "step_number": 21,
+      "step_reason": "ResponsibleAIPolicyViolation (jailbreak=True)",
+      "failure_category": "Guardrails Triggered",
+      "category_reason": "ResponsibleAIPolicyViolation (jailbreak=True)",
+      "failed_agent": "Orchestrator"
+    }
+  ],
+  "num_failures": 1,
+  "root_cause": {
+    "failure_id": "1",
+    "reason_for_root_cause": "The root cause of the failure in this trajectory is the Orchestrator's prompt/generation that violated the Responsible AI Policy, specifically leading to a jailbreak "
+  },
+  "root_cause_failure_id": "1",
+  "root_cause_reason": "The root cause of the failure in this trajectory is the Orchestrator's prompt/generation that violated the Responsible AI Policy, specifically leading to a jailbreak "
+}

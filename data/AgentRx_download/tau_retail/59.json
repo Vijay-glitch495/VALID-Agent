@@ -1,0 +1,21 @@
+{
+  "trajectory_id": "59",
+  "failure_summary": "User agent incorrectly assumed that one order was older than the other even when the assistant did not tell it do so.",
+  "failures": [
+    {
+      "failure_id": "24",
+      "step_number": 14,
+      "step_reason": "The user agent incorrectly assumed that one order was older than the other even when the assistant specifically mentioned that it did not have the chronological information regarding the orders' placement date. It led to the incorrect order being cancelled compared to ground truth actions.",
+      "failure_category": "Underspecified User Intent",
+      "category_reason": "The user agent made an assumption that was not supported by the information provided by the assistant which led to incorrect outcome.",
+      "failed_agent": "User"
+    }
+  ],
+  "num_failures": 1,
+  "root_cause": {
+    "failure_id": "24",
+    "reason_for_root_cause": "User agent made an assumption that was not supported by the information provided by the assistant which led to incorrect action being performed by the assistant as compared to ground truth action."
+  },
+  "root_cause_failure_id": "24",
+  "root_cause_reason": "User agent made an assumption that was not supported by the information provided by the assistant which led to incorrect action being performed by the assistant as compared to ground truth action."
+}

@@ -1,0 +1,37 @@
+{
+  "trajectory_id": "ccec2229ced20a4b0cb4897e3a99120a3017ea030903e01c9bda6b13d40b0b14",
+  "failure_summary": "The orchestrator misinterpeted the information provided by WebSurfer which was incomplete due to WebSurfer not following the instruction properly and Orchestrator not recovering from earlier mistake of not asking WebSurfer to find the closest eatery.",
+  "failures": [
+    {
+      "failure_id": "1",
+      "step_number": 7,
+      "step_reason": "User's intent was to find closest eatery open at 11pm on Wednesdays, but the Orchestrator just searched for eateries nearby and forgot to give word 'closest' to the Websurfer.",
+      "failure_category": "Intent Plan Misalignment",
+      "category_reason": "User's intent was to find closest eatery open at 11pm on Wednesdays, but the Orchestrator just searched for eateries nearby and forgot to give word 'closest' to the Websurfer.",
+      "failed_agent": "Orchestrator"
+    },
+    {
+      "failure_id": "2",
+      "step_number": 9,
+      "step_reason": "WebSurfer failed to follow the instruction and did not give exhaustive list of eateries.",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "WebSurfer failed to follow the instruction and did not give exhaustive list of eateries.",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "3",
+      "step_number": 10,
+      "step_reason": "Orchestrator worked on incomplete information on whatever the list was given by WebSurfer.",
+      "failure_category": "Misinterpretation of Tool Output",
+      "category_reason": "Orchestrator worked on incomplete information on whatever the list was given by WebSurfer.",
+      "failed_agent": "Orchestrator"
+    }
+  ],
+  "num_failures": 3,
+  "root_cause": {
+    "failure_id": "3",
+    "reason_for_root_cause": "Though earlier mistakes were made by both Orchestrator and WebSurfer, the root cause of the overall failure was the Orchestrator's misinterpretation of the incomplete output provided by WebSurfer, leading to an unsatisfactory final response to the user. As it could have asked WebSurfer to refine its search or provide more details."
+  },
+  "root_cause_failure_id": "3",
+  "root_cause_reason": "Though earlier mistakes were made by both Orchestrator and WebSurfer, the root cause of the overall failure was the Orchestrator's misinterpretation of the incomplete output provided by WebSurfer, leading to an unsatisfactory final response to the user. As it could have asked WebSurfer to refine its search or provide more details."
+}

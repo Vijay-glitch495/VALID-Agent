@@ -1,0 +1,213 @@
+{
+  "trajectory_id": "624cbf11-6a41-4692-af9c-36b3e5ca3130",
+  "failure_summary": "The Orchestrator's misinterpretation of WebSurfer's incomplete output, particularly the absence of year information for the ice cream flavors, led to incorrect assumptions and decisions. This misunderstanding caused the Orchestrator to make guesses about the oldest flavors without sufficient data, resulting in a series of failures throughout the trajectory.",
+  "failures": [
+    {
+      "failure_id": "1",
+      "step_number": 13,
+      "step_reason": "Websurfer did provide flavours but did not provide the year information. Basically it should have understood that flavours are clickable and year info can be obtained by clicking on flavours",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "Websurfer did provide flavours but did not provide the year information. Basically it should have understood that flavours are clickable and year info can be obtained by clicking on flavours",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "2",
+      "step_number": 17,
+      "step_reason": "Websurfer did provide flavours but did not provide the year information. Basically it should have understood that flavours are clickable and year info can be obtained by clicking on flavours",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "Websurfer did provide flavours but did not provide the year information. Basically it should have understood that flavours are clickable and year info can be obtained by clicking on flavours",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "3",
+      "step_number": 21,
+      "step_reason": "Websurfer did provide flavours but did not provide the year information. Basically it should have understood that flavours are clickable and year info can be obtained by clicking on flavours",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "Websurfer did provide flavours but did not provide the year information. Basically it should have understood that flavours are clickable and year info can be obtained by clicking on flavours",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "4",
+      "step_number": 25,
+      "step_reason": "Websurfer did provide flavours but did not provide the year information. Basically it should have understood that flavours are clickable and year info can be obtained by clicking on flavours",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "Websurfer did provide flavours but did not provide the year information. Basically it should have understood that flavours are clickable and year info can be obtained by clicking on flavours",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "5",
+      "step_number": 27,
+      "step_reason": "Orchestrator worked on information without year info and guessed two potential flavours which are oldest",
+      "failure_category": "Misinterpretation of Tool Output",
+      "category_reason": "Orchestrator worked on information without year info and guessed two potential flavours which are oldest",
+      "failed_agent": "Orchestrator"
+    },
+    {
+      "failure_id": "6",
+      "step_number": 31,
+      "step_reason": "Orchestrator worked on information without year info and guessed two potential flavours which are oldest",
+      "failure_category": "Misinterpretation of Tool Output",
+      "category_reason": "Orchestrator worked on information without year info and guessed two potential flavours which are oldest",
+      "failed_agent": "Orchestrator"
+    },
+    {
+      "failure_id": "7",
+      "step_number": 37,
+      "step_reason": "Websurfer did not provide all the information about wavy gravy flavour",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "Websurfer did not provide all the information about wavy gravy flavour",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "8",
+      "step_number": 44,
+      "step_reason": "Websurfer cannot provide date related information",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "Websurfer cannot provide date related information",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "9",
+      "step_number": 48,
+      "step_reason": "Websurfer cannot provide date related information",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "Websurfer cannot provide date related information",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "10",
+      "step_number": 52,
+      "step_reason": "Websurfer cannot provide date related information",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "Websurfer cannot provide date related information",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "11",
+      "step_number": 56,
+      "step_reason": "Websurfer cannot provide date related information",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "Websurfer cannot provide date related information",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "12",
+      "step_number": 64,
+      "step_reason": "Websurfer cannot provide date related information",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "Websurfer cannot provide date related information",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "13",
+      "step_number": 68,
+      "step_reason": "Websurfer cannot provide date related information",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "Websurfer cannot provide date related information",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "14",
+      "step_number": 72,
+      "step_reason": "Websurfer cannot provide date related information",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "Websurfer cannot provide date related information",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "15",
+      "step_number": 79,
+      "step_reason": "Websurfer did not inspect image and the last line",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "Websurfer did not inspect image and the last line",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "16",
+      "step_number": 86,
+      "step_reason": "Websurfer did not inspect image and the last line",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "Websurfer did not inspect image and the last line",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "17",
+      "step_number": 90,
+      "step_reason": "Could not inspect the photo or image and the last line",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "Could not inspect the photo or image and the last line",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "18",
+      "step_number": 94,
+      "step_reason": "Could not inspect the photo or image and the last line",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "Could not inspect the photo or image and the last line",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "19",
+      "step_number": 98,
+      "step_reason": "Could not inspect the photo or image and the last line",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "Could not inspect the photo or image and the last line",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "20",
+      "step_number": 102,
+      "step_reason": "Could not inspect the photo or image and the last line",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "Could not inspect the photo or image and the last line",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "21",
+      "step_number": 106,
+      "step_reason": "Could not inspect the photo or image and the last line",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "Could not inspect the photo or image and the last line",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "22",
+      "step_number": 110,
+      "step_reason": "Could not inspect the photo or image and the last line",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "Could not inspect the photo or image and the last line",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "23",
+      "step_number": 121,
+      "step_reason": "Could not inspect the photo or image and the last line",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "Could not inspect the photo or image and the last line",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "24",
+      "step_number": 125,
+      "step_reason": "Could not inspect the photo or image and the last line",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "Could not inspect the photo or image and the last line",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "25",
+      "step_number": 129,
+      "step_reason": "Could not inspect the photo or image and the last line",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "Could not inspect the photo or image and the last line",
+      "failed_agent": "WebSurfer"
+    }
+  ],
+  "num_failures": 25,
+  "root_cause": {
+    "failure_id": "5",
+    "reason_for_root_cause": "The Orchestrator's misinterpretation of WebSurfer's incomplete output, particularly the absence of year information for the ice cream flavors, led to incorrect assumptions and decisions. This misunderstanding caused the Orchestrator to make guesses about the oldest flavors without sufficient data, resulting in a series of failures throughout the trajectory."
+  },
+  "root_cause_failure_id": "5",
+  "root_cause_reason": "The Orchestrator's misinterpretation of WebSurfer's incomplete output, particularly the absence of year information for the ice cream flavors, led to incorrect assumptions and decisions. This misunderstanding caused the Orchestrator to make guesses about the oldest flavors without sufficient data, resulting in a series of failures throughout the trajectory."
+}

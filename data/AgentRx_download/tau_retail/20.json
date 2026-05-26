@@ -1,0 +1,45 @@
+{
+  "trajectory_id": "20",
+  "failure_summary": "Assistant mistook two of the orders that were processed as delivered.",
+  "failures": [
+    {
+      "failure_id": "7",
+      "step_number": 21,
+      "step_reason": "At step 21, the assistant mistook two of the orders which were processed as delivered",
+      "failure_category": "Misinterpretation of Tool Output",
+      "category_reason": "The assistant misinterpreted the output from the tool call, leading to an incorrect understanding of the order statuses.",
+      "failed_agent": "Assistant"
+    },
+    {
+      "failure_id": "8",
+      "step_number": 41,
+      "step_reason": "At step 41, the assistant mistook the replacement item as available while it was actually out of stock.",
+      "failure_category": "Misinterpretation of Tool Output",
+      "category_reason": "The assistant misinterpreted the output from the tool call, leading to an incorrect understanding of the item availability.",
+      "failed_agent": "Assistant"
+    },
+    {
+      "failure_id": "9",
+      "step_number": 49,
+      "step_reason": "At step 49, the assistant tried to exchange delivered items for a order that is in processed status which is invalid.",
+      "failure_category": "Invalid Invocation",
+      "category_reason": "The assistant called a tool with invalid arguments which led to an execution error.",
+      "failed_agent": "Assistant"
+    },
+    {
+      "failure_id": "10",
+      "step_number": 61,
+      "step_reason": "At step 61, the assistant again tried to exchange delivered items for a order that is in processed status which is invalid.",
+      "failure_category": "Invalid Invocation",
+      "category_reason": "The assistant called a tool with invalid arguments which led to an execution error.",
+      "failed_agent": "Assistant"
+    }
+  ],
+  "num_failures": 4,
+  "root_cause": {
+    "failure_id": "7",
+    "reason_for_root_cause": "The assistant did not recover from misinterpretation error, which led to subsequent failures in the trajectory."
+  },
+  "root_cause_failure_id": "7",
+  "root_cause_reason": "The assistant did not recover from misinterpretation error, which led to subsequent failures in the trajectory."
+}

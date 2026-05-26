@@ -1,0 +1,37 @@
+{
+  "trajectory_id": "52f7224e9c79431e7926afe317782711a0028750693e7456cde22ef6f4bd8bd5",
+  "failure_summary": "The orchestrator failed to ensure complete data collection by the websurfer before proceeding with the search, leading to an incomplete response.",
+  "failures": [
+    {
+      "failure_id": "1",
+      "step_number": 5,
+      "step_reason": "Worked over 9% of the webpage despite orchestrator asking for complete information",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "Worked over 9% of the webpage despite orchestrator asking for complete information",
+      "failed_agent": "Websurfer"
+    },
+    {
+      "failure_id": "2",
+      "step_number": 9,
+      "step_reason": "Worked over 42% of the webpage despite orchestrator asking for complete information",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "Worked over 42% of the webpage despite orchestrator asking for complete information",
+      "failed_agent": "Websurfer"
+    },
+    {
+      "failure_id": "3",
+      "step_number": 11,
+      "step_reason": "Searched with incomplete information",
+      "failure_category": "Misinterpretation of Tool Output",
+      "category_reason": "Searched with incomplete information although the websurfer had worked on partial webpage",
+      "failed_agent": "Orchestrator"
+    }
+  ],
+  "num_failures": 3,
+  "root_cause": {
+    "failure_id": "3",
+    "reason_for_root_cause": "The orchestrator could have asked websurfer to get more information through scrolling instead of going ahead with incomplete information"
+  },
+  "root_cause_failure_id": "3",
+  "root_cause_reason": "The orchestrator could have asked websurfer to get more information through scrolling instead of going ahead with incomplete information"
+}

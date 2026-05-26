@@ -1,0 +1,29 @@
+{
+  "trajectory_id": "c7afe00869f98cf363fd83677ac41757ed5e57f03eacc3d1304feb0a92084bd1",
+  "failure_summary": "The Orchestrator did not adequately handle the limited data provided by the Websurfer agent, leading to an incomplete response.",
+  "failures": [
+    {
+      "failure_id": "1",
+      "step_number": 9,
+      "step_reason": "The websurfer was asked to give full list of Daniel Craig movies on Netflix US with their IMDB ratings and durations. However it worked over 18% of the webpage",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "The websurfer was asked to give full list of Daniel Craig movies on Netflix US with their IMDB ratings and durations. However it worked over 18% of the webpage",
+      "failed_agent": "Websurfer"
+    },
+    {
+      "failure_id": "2",
+      "step_number": 10,
+      "step_reason": "Even though the websurfer told it had only 18% of the information, it went ahead and tried to search on limited set of movies that websurfer had collected",
+      "failure_category": "Misinterpretation of Tool Output",
+      "category_reason": "Even though the websurfer told it had only 18% of the information, it went ahead and tried to search on limited set of movies that websurfer had collected",
+      "failed_agent": "Orchestrator"
+    }
+  ],
+  "num_failures": 2,
+  "root_cause": {
+    "failure_id": "2",
+    "reason_for_root_cause": "The Orchestrator failed to properly assess the page coverage reported by the Websurfer agent and proceeded with incomplete data."
+  },
+  "root_cause_failure_id": "2",
+  "root_cause_reason": "The Orchestrator failed to properly assess the page coverage reported by the Websurfer agent and proceeded with incomplete data."
+}

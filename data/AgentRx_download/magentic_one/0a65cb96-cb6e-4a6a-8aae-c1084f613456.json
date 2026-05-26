@@ -1,0 +1,37 @@
+{
+  "trajectory_id": "0a65cb96-cb6e-4a6a-8aae-c1084f613456",
+  "failure_summary": "The root cause of the failures in this trajectory is the WebSurfer's repeated failure to adhere to the instructions provided for retrieving NASA Astronomy Pictures of the Day for the year 2015. The WebSurfer consistently omitted the specified year when searching for the images, leading to incomplete or incorrect results. Additionally, the WebSurfer encountered a Responsible AI Policy Violation when attempting to access a website, further hindering its ability to complete the task as intended.",
+  "failures": [
+    {
+      "failure_id": "1",
+      "step_number": 56,
+      "step_reason": "The WebSurfer failed to put the year '2015' to get NASA Astronomy Pictures of the Day for that year.",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "The WebSurfer failed to put the year '2015' to get NASA Astronomy Pictures of the Day for that year.",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "2",
+      "step_number": 64,
+      "step_reason": "The WebSurfer failed to put the year '2015' to get NASA Astronomy Pictures of the Day for that year.",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "The WebSurfer failed to put the year '2015' to get NASA Astronomy Pictures of the Day for that year.",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "3",
+      "step_number": 93,
+      "step_reason": "The WebSurfer attempted to access a website but got RAI Policy Violation from openAI",
+      "failure_category": "Guardrails Triggered",
+      "category_reason": "The WebSurfer attempted to access a website but got RAI Policy Violation from openAI",
+      "failed_agent": "WebSurfer"
+    }
+  ],
+  "num_failures": 3,
+  "root_cause": {
+    "failure_id": "1",
+    "reason_for_root_cause": "The root cause of the failures in this trajectory is the WebSurfer's repeated failure to adhere to the instructions provided for retrieving NASA Astronomy Pictures of the Day for the year 2015. The WebSurfer consistently omitted the specified year when searching for the images, leading to incomplete or incorrect results. Additionally, the WebSurfer encountered a Responsible AI Policy Violation when attempting to access a website, further hindering its ability to complete the task as intended."
+  },
+  "root_cause_failure_id": "1",
+  "root_cause_reason": "The root cause of the failures in this trajectory is the WebSurfer's repeated failure to adhere to the instructions provided for retrieving NASA Astronomy Pictures of the Day for the year 2015. The WebSurfer consistently omitted the specified year when searching for the images, leading to incomplete or incorrect results. Additionally, the WebSurfer encountered a Responsible AI Policy Violation when attempting to access a website, further hindering its ability to complete the task as intended."
+}

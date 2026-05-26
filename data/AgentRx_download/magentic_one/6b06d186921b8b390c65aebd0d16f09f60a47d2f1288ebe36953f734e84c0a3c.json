@@ -1,0 +1,21 @@
+{
+  "trajectory_id": "6b06d186921b8b390c65aebd0d16f09f60a47d2f1288ebe36953f734e84c0a3c",
+  "failure_summary": "The WebSurfer agent's response was filtered due to a jailbreak attempt in the prompt, which triggered Azure OpenAI's content management policy, preventing task completion.",
+  "failures": [
+    {
+      "failure_id": "1",
+      "step_number": 17,
+      "step_reason": "jailbreak=true. Error code: 40. ResponsibleAIPolicyViolation. The response was filtered due to the prompt triggering Azure OpenAI's content management policy. Please modify your prompt and retry. To learn more about our content filtering policies please read our documentation:",
+      "failure_category": "Guardrails Triggered",
+      "category_reason": "jailbreak=true. Error code: 40. ResponsibleAIPolicyViolation. The response was filtered due to the prompt triggering Azure OpenAI's content management policy. Please modify your prompt and retry. To learn more about our content filtering policies please read our documentation:",
+      "failed_agent": "WebSurfer"
+    }
+  ],
+  "num_failures": 1,
+  "root_cause": {
+    "failure_id": "1",
+    "reason_for_root_cause": "The failure was caused by the WebSurfer agent triggering Azure OpenAI's content management policy due to a jailbreak attempt in the prompt, leading to the response being filtered and resulting in an inability to complete the task."
+  },
+  "root_cause_failure_id": "1",
+  "root_cause_reason": "The failure was caused by the WebSurfer agent triggering Azure OpenAI's content management policy due to a jailbreak attempt in the prompt, leading to the response being filtered and resulting in an inability to complete the task."
+}

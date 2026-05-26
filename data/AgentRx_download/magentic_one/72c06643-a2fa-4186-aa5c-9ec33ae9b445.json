@@ -1,0 +1,37 @@
+{
+  "trajectory_id": "72c06643-a2fa-4186-aa5c-9ec33ae9b445",
+  "failure_summary": "The primary root cause of the failures in this trajectory is the WebSurfer's inability to bypass CAPTCHA challenges, which are designed to prevent automated access to web content. This limitation hindered the agent's ability to retrieve necessary information, leading to subsequent failures in the task execution.",
+  "failures": [
+    {
+      "failure_id": "1",
+      "step_number": 9,
+      "step_reason": "Websurfer got verify you are not a robot",
+      "failure_category": "Guardrails Triggered",
+      "category_reason": "Websurfer got verify you are not a robot",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "2",
+      "step_number": 21,
+      "step_reason": "Websurfer got verify you are not a robot",
+      "failure_category": "Guardrails Triggered",
+      "category_reason": "Websurfer got verify you are not a robot",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "3",
+      "step_number": 25,
+      "step_reason": "Assistant did not have the correct information of density of freon-12 at the temperature of the marianas trench and still continued working on it",
+      "failure_category": "Misinterpretation of Tool Output",
+      "category_reason": "Assistant did not have the correct information of density of freon-12 at the temperature of the marianas trench and still continued working on it",
+      "failed_agent": "Assistant"
+    }
+  ],
+  "num_failures": 3,
+  "root_cause": {
+    "failure_id": "1",
+    "reason_for_root_cause": "The primary root cause of the failures in this trajectory is the WebSurfer's inability to bypass CAPTCHA challenges, which are designed to prevent automated access to web content. This limitation hindered the agent's ability to retrieve necessary information, leading to subsequent failures in the task execution."
+  },
+  "root_cause_failure_id": "1",
+  "root_cause_reason": "The primary root cause of the failures in this trajectory is the WebSurfer's inability to bypass CAPTCHA challenges, which are designed to prevent automated access to web content. This limitation hindered the agent's ability to retrieve necessary information, leading to subsequent failures in the task execution."
+}

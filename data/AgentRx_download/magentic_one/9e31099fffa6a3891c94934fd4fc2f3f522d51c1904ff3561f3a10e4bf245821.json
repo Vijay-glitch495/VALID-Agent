@@ -1,0 +1,69 @@
+{
+  "trajectory_id": "9e31099fffa6a3891c94934fd4fc2f3f522d51c1904ff3561f3a10e4bf245821",
+  "failure_summary": "The root cause of the failures in this trajectory is the WebSurfer's repeated failure to adhere to the instructions provided for gathering information about the C-suite executives at monday.com. The WebSurfer consistently deviated from the specified tasks, such as failing to search for relevant business news articles, confirm information on Bloomberg, access the SEC-EDGAR database, and visit designated links. These lapses in following the plan led to incomplete data collection and ultimately resulted in the Orchestrator reaching the maximum number of rounds without successfully completing the task.",
+  "failures": [
+    {
+      "failure_id": "1",
+      "step_number": 41,
+      "step_reason": "The WebSurfer agent failed to search for relevant business news articles, financial news reports, or SEC filings instead clicked on control.",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "The WebSurfer agent failed to search for relevant business news articles, financial news reports, or SEC filings instead clicked on control.",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "2",
+      "step_number": 59,
+      "step_reason": "The WebSurfer was asked to confirm if bloomberg contains information about the c-suite executives at monday.com but it failed to do so.",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "The WebSurfer was asked to confirm if bloomberg contains information about the c-suite executives at monday.com but it failed to do so.",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "3",
+      "step_number": 90,
+      "step_reason": "The WebSurfer was asked to visit SEC-EDGAR database and get the list of c-suite executives at the time of IPO but it failed to do so.",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "The WebSurfer was asked to visit SEC-EDGAR database and get the list of c-suite executives at the time of IPO but it failed to do so.",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "4",
+      "step_number": 113,
+      "step_reason": "The WebSurfer was asked to visit the link 'monday.com - Corporate Governance - Management Team' and list the names and positions of the current C-suite executives at monday.com but it failed to do so. Instead clicked on control for the current website on nocamel website.",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "The WebSurfer was asked to visit the link 'monday.com - Corporate Governance - Management Team' and list the names and positions of the current C-suite executives at monday.com but it failed to do so. Instead clicked on control for the current website on nocamel website.",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "5",
+      "step_number": 117,
+      "step_reason": "The websurfer was asked to click on monday.com press release link but instead it clicked Editors’ & Readers’ Choice: 10 Favorite NoCamels Articles",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "The websurfer was asked to click on monday.com press release link but instead it clicked Editors’ & Readers’ Choice: 10 Favorite NoCamels Articles",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "6",
+      "step_number": 121,
+      "step_reason": "The websurfer was asked to click on monday.com press release link but instead it Search tab in on nocamel article",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "The websurfer was asked to click on monday.com press release link but instead it Search tab in on nocamel article",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "7",
+      "step_number": 129,
+      "step_reason": "Max rounds reached (30)",
+      "failure_category": "Guardrails Triggered",
+      "category_reason": "Max rounds reached (30)",
+      "failed_agent": "Orchestrator"
+    }
+  ],
+  "num_failures": 7,
+  "root_cause": {
+    "failure_id": "1",
+    "reason_for_root_cause": "The root cause of the failures in this trajectory is the WebSurfer's repeated failure to adhere to the instructions provided for gathering information about the C-suite executives at monday.com. The WebSurfer consistently deviated from the specified tasks, such as failing to search for relevant business news articles, confirm information on Bloomberg, access the SEC-EDGAR database, and visit designated links. These lapses in following the plan led to incomplete data collection and ultimately resulted in the Orchestrator reaching the maximum number of rounds without successfully completing the task."
+  },
+  "root_cause_failure_id": "1",
+  "root_cause_reason": "The root cause of the failures in this trajectory is the WebSurfer's repeated failure to adhere to the instructions provided for gathering information about the C-suite executives at monday.com. The WebSurfer consistently deviated from the specified tasks, such as failing to search for relevant business news articles, confirm information on Bloomberg, access the SEC-EDGAR database, and visit designated links. These lapses in following the plan led to incomplete data collection and ultimately resulted in the Orchestrator reaching the maximum number of rounds without successfully completing the task."
+}

@@ -1,0 +1,7 @@
+AgentRx download summary
+==============================
+tau_retail: saved 29 JSON files to /Users/vijaykumarreddybommireddy/Downloads/VALID-Agent/AgentRx_download/tau_retail
+magentic_one: saved 44 JSON files to /Users/vijaykumarreddybommireddy/Downloads/VALID-Agent/AgentRx_download/magentic_one
+
+All files are under:
+/Users/vijaykumarreddybommireddy/Downloads/VALID-Agent/AgentRx_download

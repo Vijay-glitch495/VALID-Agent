@@ -1,0 +1,21 @@
+{
+  "trajectory_id": "47",
+  "failure_summary": "Assistant prematurely called transfer to human tool as cannot support expediting the refund process quicker as requested by the user.",
+  "failures": [
+    {
+      "failure_id": "22",
+      "step_number": 19,
+      "step_reason": "At step 19, the assistant prematurely called transfer to human tool whereas it should have first called the return order tool",
+      "failure_category": "Intent Not Supported",
+      "category_reason": "The agent cannot support the process to expedite the refund process quicker, that is within the 3 days requested by the user. Hence, the assistant transferred to the human agent.",
+      "failed_agent": "Assistant"
+    }
+  ],
+  "num_failures": 1,
+  "root_cause": {
+    "failure_id": "22",
+    "reason_for_root_cause": "Premature transfer to the human agent which prevented the assistant to refund the order as included in the ground truth."
+  },
+  "root_cause_failure_id": "22",
+  "root_cause_reason": "Premature transfer to the human agent which prevented the assistant to refund the order as included in the ground truth."
+}

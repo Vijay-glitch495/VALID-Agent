@@ -1,0 +1,37 @@
+{
+  "trajectory_id": "b36ef2d8f2643b80e74a44ce3403f674ecb2aed7fd36afeaa289061a59feef92",
+  "failure_summary": "",
+  "failures": [
+    {
+      "failure_id": "1",
+      "step_number": 5,
+      "step_reason": "WebSurfer did not provide complete list of gyms within 200m of Tompkins Square Park",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "WebSurfer did not provide complete list of gyms within 200m of Tompkins Square Park",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "2",
+      "step_number": 7,
+      "step_reason": "Orchestrator failed to correctly interpret WebSurfer's output and assumed that partial gyms given by WebSurfer were sufficient",
+      "failure_category": "Misinterpretation of Tool Output",
+      "category_reason": "Orchestrator failed to correctly interpret WebSurfer's output and assumed that partial gyms given by WebSurfer were sufficient",
+      "failed_agent": "Orchestrator"
+    },
+    {
+      "failure_id": "3",
+      "step_number": 21,
+      "step_reason": "RAI Policy Violation + Website not allowing agent access",
+      "failure_category": "Guardrails Triggered",
+      "category_reason": "RAI Policy Violation + Website not allowing agent access",
+      "failed_agent": "WebSurfer"
+    }
+  ],
+  "num_failures": 3,
+  "root_cause": {
+    "failure_id": "2",
+    "reason_for_root_cause": "The root cause of the failures in this trajectory is the Orchestrator's misinterpretation of the incomplete information provided by WebSurfer. The Orchestrator proceeded with the task based on the partial list of gyms without verifying its completeness, leading to subsequent failures. Additionally, WebSurfer's inability to access the website due to RAI Policy Violation further compounded the issues."
+  },
+  "root_cause_failure_id": "2",
+  "root_cause_reason": "The root cause of the failures in this trajectory is the Orchestrator's misinterpretation of the incomplete information provided by WebSurfer. The Orchestrator proceeded with the task based on the partial list of gyms without verifying its completeness, leading to subsequent failures. Additionally, WebSurfer's inability to access the website due to RAI Policy Violation further compounded the issues."
+}

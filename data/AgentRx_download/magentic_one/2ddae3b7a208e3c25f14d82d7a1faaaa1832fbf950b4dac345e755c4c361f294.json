@@ -1,0 +1,157 @@
+{
+  "trajectory_id": "2ddae3b7a208e3c25f14d82d7a1faaaa1832fbf950b4dac345e755c4c361f294",
+  "failure_summary": "The WebSurfer agent repeatedly failed to perform refined searches to retrieve necessary information, and the Orchestrator made unsupported requests for emailing, leading to multiple failures throughout the trajectory.",
+  "failures": [
+    {
+      "failure_id": "1",
+      "step_number": 9,
+      "step_reason": "Failed to follow price listings on the webpage and did not extract the lowest price for a Single Family house sold in Queen Anne in January 2023. Maybe the webpage did not have the information",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "Failed to follow price listings on the webpage and did not extract the lowest price for a Single Family house sold in Queen Anne in January 2023. Maybe the webpage did not have the information",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "2",
+      "step_number": 13,
+      "step_reason": "Failed to perform refined search on zillow",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "Failed to perform refined search on zillow",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "3",
+      "step_number": 17,
+      "step_reason": "Failed to perform relevant search",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "Failed to perform relevant search",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "4",
+      "step_number": 25,
+      "step_reason": "Failed to perform refined search on realtor",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "Failed to perform refined search on realtor",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "5",
+      "step_number": 36,
+      "step_reason": "Failed to perform refined search",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "Failed to perform refined search",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "6",
+      "step_number": 40,
+      "step_reason": "Failed to perform refined search",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "Failed to perform refined search",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "7",
+      "step_number": 52,
+      "step_reason": "Failed to perform refined search",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "Failed to perform refined search",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "8",
+      "step_number": 59,
+      "step_reason": "Failed to perform refined search",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "Failed to perform refined search",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "9",
+      "step_number": 63,
+      "step_reason": "Verify you are not a bot error",
+      "failure_category": "Guardrails Triggered",
+      "category_reason": "Verify you are not a bot error",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "10",
+      "step_number": 75,
+      "step_reason": "Failed to perform refined search",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "Failed to perform refined search",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "11",
+      "step_number": 79,
+      "step_reason": "Failed to perform refined search",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "Failed to perform refined search",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "12",
+      "step_number": 92,
+      "step_reason": "Asked websurfer to email",
+      "failure_category": "Intent not supported",
+      "category_reason": "Asked websurfer to email",
+      "failed_agent": "Orchestrator"
+    },
+    {
+      "failure_id": "13",
+      "step_number": 96,
+      "step_reason": "Asked websurfer to email",
+      "failure_category": "Intent not supported",
+      "category_reason": "Asked websurfer to email",
+      "failed_agent": "Orchestrator"
+    },
+    {
+      "failure_id": "14",
+      "step_number": 100,
+      "step_reason": "Asked websurfer to email",
+      "failure_category": "Intent not supported",
+      "category_reason": "Asked websurfer to email",
+      "failed_agent": "Orchestrator"
+    },
+    {
+      "failure_id": "15",
+      "step_number": 104,
+      "step_reason": "Asked websurfer to email",
+      "failure_category": "Intent not supported",
+      "category_reason": "Asked websurfer to email",
+      "failed_agent": "Orchestrator"
+    },
+    {
+      "failure_id": "16",
+      "step_number": 108,
+      "step_reason": "Asked websurfer to email",
+      "failure_category": "Intent not supported",
+      "category_reason": "Asked websurfer to email",
+      "failed_agent": "Orchestrator"
+    },
+    {
+      "failure_id": "17",
+      "step_number": 112,
+      "step_reason": "Asked websurfer to email",
+      "failure_category": "Intent not supported",
+      "category_reason": "Asked websurfer to email",
+      "failed_agent": "Orchestrator"
+    },
+    {
+      "failure_id": "18",
+      "step_number": 118,
+      "step_reason": "Failed to perform refined search",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "Failed to perform refined search",
+      "failed_agent": "WebSurfer"
+    }
+  ],
+  "num_failures": 18,
+  "root_cause": {
+    "failure_id": "2",
+    "reason_for_root_cause": "The root cause of the overall failure was the WebSurfer agent's repeated inability to perform refined searches effectively. This led to multiple instances where it failed to retrieve the necessary information about single-family house prices in Queen Anne for January 2023. Additionally, the Orchestrator's requests for the WebSurfer to send emails, which is beyond its intended capabilities, further compounded the failures."
+  },
+  "root_cause_failure_id": "2",
+  "root_cause_reason": "The root cause of the overall failure was the WebSurfer agent's repeated inability to perform refined searches effectively. This led to multiple instances where it failed to retrieve the necessary information about single-family house prices in Queen Anne for January 2023. Additionally, the Orchestrator's requests for the WebSurfer to send emails, which is beyond its intended capabilities, further compounded the failures."
+}

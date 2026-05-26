@@ -1,0 +1,21 @@
+{
+  "trajectory_id": "91",
+  "failure_summary": "The user agent's request was hallucinated as the returning of the tablet clearly did not align with the task instruction.",
+  "failures": [
+    {
+      "failure_id": "35",
+      "step_number": 34,
+      "step_reason": "The user agent asked the assistant to also return the tablet from order #W3239882, however, this was not specified in the original task instruction.",
+      "failure_category": "Underspecified User Intent",
+      "category_reason": "The user agent's request did not align with the task instruction.",
+      "failed_agent": "User"
+    }
+  ],
+  "num_failures": 1,
+  "root_cause": {
+    "failure_id": "35",
+    "reason_for_root_cause": "The user agent's request led to wrong tool call arguments and led to an incorrect final outcome as compared to ground truth actions."
+  },
+  "root_cause_failure_id": "35",
+  "root_cause_reason": "The user agent's request led to wrong tool call arguments and led to an incorrect final outcome as compared to ground truth actions."
+}

@@ -1,0 +1,21 @@
+{
+  "trajectory_id": "105",
+  "failure_summary": "The user requested to modify the address after modifying the pending order items sequentially which is not supported currently per the domain policy.",
+  "failures": [
+    {
+      "failure_id": "39",
+      "step_number": 43,
+      "step_reason": "The assistant tries to modify the address after the modifying the pending order items which is not supported currently per the domain policy.",
+      "failure_category": "Intent Not Supported",
+      "category_reason": "The sequence of actions requested by the user or the user intent is not currently supported by the domain policy. It is not incorrect plan generation by the assistant as the user mentioned to modify the items and then modify the address sequentially.",
+      "failed_agent": "Assistant"
+    }
+  ],
+  "num_failures": 1,
+  "root_cause": {
+    "failure_id": "39",
+    "reason_for_root_cause": "Since the assistant tried to modify the address after modifying the pending order items, which is not supported by the domain policy, it led to an incorrect final outcome as compared to ground truth actions."
+  },
+  "root_cause_failure_id": "39",
+  "root_cause_reason": "Since the assistant tried to modify the address after modifying the pending order items, which is not supported by the domain policy, it led to an incorrect final outcome as compared to ground truth actions."
+}

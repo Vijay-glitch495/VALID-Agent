@@ -1,0 +1,21 @@
+{
+  "trajectory_id": "ebbc1f13-d24d-40df-9068-adcf735b4240",
+  "failure_summary": "The Websurfer agent was blocked by Cloudflare's anti-bot measures, preventing it from accessing the required information.",
+  "failures": [
+    {
+      "failure_id": "1",
+      "step_number": 17,
+      "step_reason": "WebSurfer could not get past Cloudflare 'verify you are not a robot' check on Collins Dictionary website.",
+      "failure_category": "Guardrails Triggered",
+      "category_reason": "WebSurfer could not get past Cloudflare 'verify you are not a robot' check on Collins Dictionary website.",
+      "failed_agent": "Websurfer"
+    }
+  ],
+  "num_failures": 1,
+  "root_cause": {
+    "failure_id": "1",
+    "reason_for_root_cause": "The Websurfer agent was unable to bypass the Cloudflare protection, which is a common barrier for automated agents."
+  },
+  "root_cause_failure_id": "1",
+  "root_cause_reason": "The Websurfer agent was unable to bypass the Cloudflare protection, which is a common barrier for automated agents."
+}

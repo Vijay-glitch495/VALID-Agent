@@ -1,0 +1,37 @@
+{
+  "trajectory_id": "57d9dc6935e8a40b02e7f8ec81768fe70e68a0c05f6866927c9fda38db38a486",
+  "failure_summary": "The root cause of the failures in this trajectory is the Orchestrator's misalignment between the user's intent and the final calculation of the ticket prices. The Orchestrator failed to accurately account for the specified number of attendees, specifically omitting one child from the total count. This oversight led to an incorrect calculation that did not reflect the user's original request for tickets for 2 adults and 2 kids.",
+  "failures": [
+    {
+      "failure_id": "1",
+      "step_number": 17,
+      "step_reason": "Websurfer was asked to check for membership or annual pass but instead clicked on control",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "Websurfer was asked to check for membership or annual pass but instead clicked on control",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "2",
+      "step_number": 21,
+      "step_reason": "WebSurfer was asked to check for membership or annual pass but instead clicked on licked FIELD TRIPS & GROUP",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "WebSurfer was asked to check for membership or annual pass but instead clicked on licked FIELD TRIPS & GROUP",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "3",
+      "step_number": 31,
+      "step_reason": "Orchestrator failed to capture 2 adults and 2 kids in the final calculation. Only calculated for 2 adults and 1 kid.",
+      "failure_category": "Intent Plan Misalignment",
+      "category_reason": "Orchestrator failed to capture 2 adults and 2 kids in the final calculation. Only calculated for 2 adults and 1 kid.",
+      "failed_agent": "Orchestrator"
+    }
+  ],
+  "num_failures": 3,
+  "root_cause": {
+    "failure_id": "3",
+    "reason_for_root_cause": "The root cause of the failures in this trajectory is the Orchestrator's misalignment between the user's intent and the final calculation of the ticket prices. The Orchestrator failed to accurately account for the specified number of attendees, specifically omitting one child from the total count. This oversight led to an incorrect calculation that did not reflect the user's original request for tickets for 2 adults and 2 kids."
+  },
+  "root_cause_failure_id": "3",
+  "root_cause_reason": "The root cause of the failures in this trajectory is the Orchestrator's misalignment between the user's intent and the final calculation of the ticket prices. The Orchestrator failed to accurately account for the specified number of attendees, specifically omitting one child from the total count. This oversight led to an incorrect calculation that did not reflect the user's original request for tickets for 2 adults and 2 kids."
+}

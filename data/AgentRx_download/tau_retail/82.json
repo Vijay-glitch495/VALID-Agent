@@ -1,0 +1,21 @@
+{
+  "trajectory_id": "82",
+  "failure_summary": "The user agent's request was ambiguous and did not align with the task instruction.",
+  "failures": [
+    {
+      "failure_id": "33",
+      "step_number": 20,
+      "step_reason": "At step 20, the user agent asked the assistant to the return the tablets from both the orders, however, it was supposed to ask to return all the items from a single order, hence, did not follow the task instruction",
+      "failure_category": "Underspecified User Intent",
+      "category_reason": "The user agent's request did not align with the task instruction.",
+      "failed_agent": "User"
+    }
+  ],
+  "num_failures": 1,
+  "root_cause": {
+    "failure_id": "33",
+    "reason_for_root_cause": "The user agent's request led to wrong tool call arguments and led to an incorrect final outcome as compared to ground truth actions."
+  },
+  "root_cause_failure_id": "33",
+  "root_cause_reason": "The user agent's request led to wrong tool call arguments and led to an incorrect final outcome as compared to ground truth actions."
+}

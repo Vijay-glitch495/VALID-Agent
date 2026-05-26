@@ -1,0 +1,21 @@
+{
+  "trajectory_id": "80",
+  "failure_summary": "The assistant's execution was interrupted due to an unexpected system error.",
+  "failures": [
+    {
+      "failure_id": "32",
+      "step_number": 26,
+      "step_reason": "The execution of the assistant ended prematurely because of system failure.",
+      "failure_category": "System Failure",
+      "category_reason": "The assistant's execution was interrupted due to an unexpected system error.",
+      "failed_agent": "Assistant"
+    }
+  ],
+  "num_failures": 1,
+  "root_cause": {
+    "failure_id": "32",
+    "reason_for_root_cause": "The assistant's execution was interrupted due to an unexpected system error."
+  },
+  "root_cause_failure_id": "32",
+  "root_cause_reason": "The assistant's execution was interrupted due to an unexpected system error."
+}

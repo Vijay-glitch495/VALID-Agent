@@ -1,0 +1,21 @@
+{
+  "trajectory_id": "79",
+  "failure_summary": "The task instruction was ambiguous with regards to the color of the 1000ml bottle to be exchanged which led to incorrect matching with ground truth actions.",
+  "failures": [
+    {
+      "failure_id": "31",
+      "step_number": 20,
+      "step_reason": "The task instruction did not specify the color of the 1000ml bottle to be exchanged whether it was red or black. Because of this ambiguity, the user agent picked the black bottle whereas the ground truth as the red variant which did not correspond with the ground truth actions. The red variant instead matched the ground truth.",
+      "failure_category": "Underspecified User Intent",
+      "category_reason": "The task instruction is underspecified with regards to the color of the 1000ml bottle to be exchanged.",
+      "failed_agent": "User"
+    }
+  ],
+  "num_failures": 1,
+  "root_cause": {
+    "failure_id": "31",
+    "reason_for_root_cause": "The assistant was not able to recover as it modified the wrong item in the order due to ambiguity in the task instruction."
+  },
+  "root_cause_failure_id": "31",
+  "root_cause_reason": "The assistant was not able to recover as it modified the wrong item in the order due to ambiguity in the task instruction."
+}

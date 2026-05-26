@@ -1,0 +1,21 @@
+{
+  "trajectory_id": "87",
+  "failure_summary": "The assitant came up with an incorrect plan and only modified two of the three pending order addresses as per the user request.",
+  "failures": [
+    {
+      "failure_id": "34",
+      "step_number": 37,
+      "step_reason": "The assistant agent should have modified all the three pending order addresses but it only modified the first two pending order addresses and claimed that it completed all the updates.",
+      "failure_category": "Intent Plan Misalignment",
+      "category_reason": "The assistant's plan was incorrect, it should have modified all the three pending order addresses as per the user request.",
+      "failed_agent": "Assistant"
+    }
+  ],
+  "num_failures": 1,
+  "root_cause": {
+    "failure_id": "34",
+    "reason_for_root_cause": "Since the assistant only modified the first two pending order addresses and claimed completion, it led to an incorrect final outcome as compared to ground truth actions."
+  },
+  "root_cause_failure_id": "34",
+  "root_cause_reason": "Since the assistant only modified the first two pending order addresses and claimed completion, it led to an incorrect final outcome as compared to ground truth actions."
+}

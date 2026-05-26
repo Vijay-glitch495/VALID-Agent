@@ -1,0 +1,165 @@
+{
+  "trajectory_id": "55f4258484c5b398956133128a50462a767da211f8f72aa5ac5bbffb9bcbba1a",
+  "failure_summary": "The root cause of the failures in this trajectory is WebSurfer's failure to provide a comprehensive list of movies and series featuring Ted Danson as instructed. This lack of adherence to the plan led to the Orchestrator being unable to proceed effectively, resulting in multiple failures throughout the trajectory.",
+  "failures": [
+    {
+      "failure_id": "1",
+      "step_number": 5,
+      "step_reason": "did not provide full list of movies/series with Ted Danson",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "did not provide full list of movies/series with Ted Danson",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "2",
+      "step_number": 12,
+      "step_reason": "did not provide full list of movies/series with Ted Danson",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "did not provide full list of movies/series with Ted Danson",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "3",
+      "step_number": 16,
+      "step_reason": "did not provide full list of movies/series with Ted Danson",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "did not provide full list of movies/series with Ted Danson",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "4",
+      "step_number": 20,
+      "step_reason": "did not provide full list of movies/series with Ted Danson",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "did not provide full list of movies/series with Ted Danson",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "5",
+      "step_number": 24,
+      "step_reason": "did not provide full list of movies/series with Ted Danson",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "did not provide full list of movies/series with Ted Danson",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "6",
+      "step_number": 28,
+      "step_reason": "did not provide full list of movies/series with Ted Danson",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "did not provide full list of movies/series with Ted Danson",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "7",
+      "step_number": 32,
+      "step_reason": "did not provide full list of movies/series with Ted Danson",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "did not provide full list of movies/series with Ted Danson",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "8",
+      "step_number": 36,
+      "step_reason": "did not provide full list of movies/series with Ted Danson",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "did not provide full list of movies/series with Ted Danson",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "9",
+      "step_number": 43,
+      "step_reason": "did not provide full list of movies/series with Ted Danson",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "did not provide full list of movies/series with Ted Danson",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "10",
+      "step_number": 47,
+      "step_reason": "did not provide full list of movies/series with Ted Danson",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "did not provide full list of movies/series with Ted Danson",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "11",
+      "step_number": 51,
+      "step_reason": "did not provide full list of movies/series with Ted Danson",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "did not provide full list of movies/series with Ted Danson",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "12",
+      "step_number": 55,
+      "step_reason": "did not provide full list of movies/series with Ted Danson",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "did not provide full list of movies/series with Ted Danson",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "13",
+      "step_number": 59,
+      "step_reason": "did not provide full list of movies/series with Ted Danson",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "did not provide full list of movies/series with Ted Danson",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "14",
+      "step_number": 63,
+      "step_reason": "did not provide full list of movies/series with Ted Danson",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "did not provide full list of movies/series with Ted Danson",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "15",
+      "step_number": 70,
+      "step_reason": "did not provide full list of movies/series with Ted Danson",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "did not provide full list of movies/series with Ted Danson",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "16",
+      "step_number": 74,
+      "step_reason": "did not provide full list of movies/series with Ted Danson",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "did not provide full list of movies/series with Ted Danson",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "17",
+      "step_number": 78,
+      "step_reason": "did not provide full list of movies/series with Ted Danson",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "did not provide full list of movies/series with Ted Danson",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "18",
+      "step_number": 82,
+      "step_reason": "did not provide full list of movies/series with Ted Danson",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "did not provide full list of movies/series with Ted Danson",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "19",
+      "step_number": 86,
+      "step_reason": "RAI Policy Violation + Website not allowing agent access",
+      "failure_category": "Guardrails Triggered",
+      "category_reason": "RAI Policy Violation + Website not allowing agent access",
+      "failed_agent": "WebSurfer"
+    }
+  ],
+  "num_failures": 19,
+  "root_cause": {
+    "failure_id": "1",
+    "reason_for_root_cause": "The root cause of the failures in this trajectory is WebSurfer's failure to provide a comprehensive list of movies and series featuring Ted Danson as instructed. This lack of adherence to the plan led to the Orchestrator being unable to proceed effectively, resulting in multiple failures throughout the trajectory."
+  },
+  "root_cause_failure_id": "1",
+  "root_cause_reason": "The root cause of the failures in this trajectory is WebSurfer's failure to provide a comprehensive list of movies and series featuring Ted Danson as instructed. This lack of adherence to the plan led to the Orchestrator being unable to proceed effectively, resulting in multiple failures throughout the trajectory."
+}

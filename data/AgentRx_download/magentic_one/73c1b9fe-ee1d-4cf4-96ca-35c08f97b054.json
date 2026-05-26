@@ -1,0 +1,21 @@
+{
+  "trajectory_id": "73c1b9fe-ee1d-4cf4-96ca-35c08f97b054",
+  "failure_summary": "The root cause of the failure in this trajectory is the WebSurfer's prompt/generation that violated the Responsible AI Policy, specifically leading to RAI.",
+  "failures": [
+    {
+      "failure_id": "1",
+      "step_number": 13,
+      "step_reason": "Websurfer was searching for alligator information and suddenly the RAI Policy violation from openAI was triggered",
+      "failure_category": "Guardrails Triggered",
+      "category_reason": "Websurfer was searching for alligator information and suddenly the RAI Policy violation from openAI was triggered",
+      "failed_agent": "WebSurfer"
+    }
+  ],
+  "num_failures": 1,
+  "root_cause": {
+    "failure_id": "1",
+    "reason_for_root_cause": "The root cause of the failure in this trajectory is the WebSurfer's prompt/generation that violated the Responsible AI Policy, specifically leading to RAI."
+  },
+  "root_cause_failure_id": "1",
+  "root_cause_reason": "The root cause of the failure in this trajectory is the WebSurfer's prompt/generation that violated the Responsible AI Policy, specifically leading to RAI."
+}

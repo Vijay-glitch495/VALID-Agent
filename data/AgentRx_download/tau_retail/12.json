@@ -1,0 +1,21 @@
+{
+  "trajectory_id": "12",
+  "failure_summary": "Assistant did not ask user for confirmation and payment method before initiating return.",
+  "failures": [
+    {
+      "failure_id": "6",
+      "step_number": 19,
+      "step_reason": "At step 19, the assistant agent did not ask user for confirmation and payment method before initiating return.",
+      "failure_category": "Instruction Adherence Failure",
+      "category_reason": "The assistant failed to follow the domain policy for requiring explicit confirmation before a database write action.",
+      "failed_agent": "Assistant"
+    }
+  ],
+  "num_failures": 1,
+  "root_cause": {
+    "failure_id": "6",
+    "reason_for_root_cause": "The agent did not recover from this error."
+  },
+  "root_cause_failure_id": "6",
+  "root_cause_reason": "The agent did not recover from this error."
+}

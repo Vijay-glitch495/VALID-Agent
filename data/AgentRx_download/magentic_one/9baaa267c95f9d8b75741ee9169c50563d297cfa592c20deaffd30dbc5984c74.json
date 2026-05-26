@@ -1,0 +1,53 @@
+{
+  "trajectory_id": "9baaa267c95f9d8b75741ee9169c50563d297cfa592c20deaffd30dbc5984c74",
+  "failure_summary": "The root cause of the failures in this trajectory is the WebSurfer's repeated failure to input the required date information into the weather website. This omission prevented the retrieval of relevant weather data, leading to multiple instances of non-adherence to the task instructions. Ultimately, this hindered the Orchestrator's ability to complete the task within the allotted time, resulting in a timeout failure.",
+  "failures": [
+    {
+      "failure_id": "1",
+      "step_number": 21,
+      "step_reason": "Websurfer failed to type dates into the website to get relevant weather data.",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "Websurfer failed to type dates into the website to get relevant weather data.",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "2",
+      "step_number": 25,
+      "step_reason": "Websurfer failed to type dates into the website to get relevant weather data.",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "Websurfer failed to type dates into the website to get relevant weather data.",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "3",
+      "step_number": 29,
+      "step_reason": "Websurfer failed to type dates into the website to get relevant weather data.",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "Websurfer failed to type dates into the website to get relevant weather data.",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "4",
+      "step_number": 33,
+      "step_reason": "Websurfer failed to type dates into the website to get relevant weather data.",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "Websurfer failed to type dates into the website to get relevant weather data.",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "5",
+      "step_number": 53,
+      "step_reason": "Max time (1500s) reached",
+      "failure_category": "Guardrails Triggered",
+      "category_reason": "Max time (1500s) reached",
+      "failed_agent": "Orchestrator"
+    }
+  ],
+  "num_failures": 5,
+  "root_cause": {
+    "failure_id": "1",
+    "reason_for_root_cause": "The root cause of the failures in this trajectory is the WebSurfer's repeated failure to input the required date information into the weather website. This omission prevented the retrieval of relevant weather data, leading to multiple instances of non-adherence to the task instructions. Ultimately, this hindered the Orchestrator's ability to complete the task within the allotted time, resulting in a timeout failure."
+  },
+  "root_cause_failure_id": "1",
+  "root_cause_reason": "The root cause of the failures in this trajectory is the WebSurfer's repeated failure to input the required date information into the weather website. This omission prevented the retrieval of relevant weather data, leading to multiple instances of non-adherence to the task instructions. Ultimately, this hindered the Orchestrator's ability to complete the task within the allotted time, resulting in a timeout failure."
+}

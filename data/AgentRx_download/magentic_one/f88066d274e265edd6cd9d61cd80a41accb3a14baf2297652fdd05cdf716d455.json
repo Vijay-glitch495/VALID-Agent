@@ -1,0 +1,21 @@
+{
+  "trajectory_id": "f88066d274e265edd6cd9d61cd80a41accb3a14baf2297652fdd05cdf716d455",
+  "failure_summary": "The root cause of the failure in this trajectory is a system failure where the Orchestrator did not respond to the WebSurfer agent, leading to an abrupt termination of the agentic run. This lack of communication between the agents resulted in an incomplete execution of the task.",
+  "failures": [
+    {
+      "failure_id": "1",
+      "step_number": 17,
+      "step_reason": "The orchestration did not respond to websurfer and the agentic run abruptly stopped.",
+      "failure_category": "System Failure",
+      "category_reason": "The orchestration did not respond to websurfer and the agentic run abruptly stopped.",
+      "failed_agent": "WebSurfer"
+    }
+  ],
+  "num_failures": 1,
+  "root_cause": {
+    "failure_id": "1",
+    "reason_for_root_cause": "The root cause of the failure in this trajectory is a system failure where the Orchestrator did not respond to the WebSurfer agent, leading to an abrupt termination of the agentic run. This lack of communication between the agents resulted in an incomplete execution of the task."
+  },
+  "root_cause_failure_id": "1",
+  "root_cause_reason": "The root cause of the failure in this trajectory is a system failure where the Orchestrator did not respond to the WebSurfer agent, leading to an abrupt termination of the agentic run. This lack of communication between the agents resulted in an incomplete execution of the task."
+}

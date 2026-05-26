@@ -1,0 +1,21 @@
+{
+  "trajectory_id": "72",
+  "failure_summary": "The assistant modified the order items before changing the shipping address which locked the order and hence is unable to modify the shipping address later which is against the ground truth actions.",
+  "failures": [
+    {
+      "failure_id": "28",
+      "step_number": 21,
+      "step_reason": "At step 21, the assistant modifies order items before modifying address which locks in the order and hence is unable to modify the shipping address later.",
+      "failure_category": "Intent Plan Misalignment",
+      "category_reason": "Here, the agent came up with an incorrect plan with a wrong sequence of tool calls. It should have first modified the shipping address before modifying the order items in the pending order.",
+      "failed_agent": "Assistant"
+    }
+  ],
+  "num_failures": 1,
+  "root_cause": {
+    "failure_id": "28",
+    "reason_for_root_cause": "The assistant came up with an incorrect plan with a wrong sequence of tool calls."
+  },
+  "root_cause_failure_id": "28",
+  "root_cause_reason": "The assistant came up with an incorrect plan with a wrong sequence of tool calls."
+}

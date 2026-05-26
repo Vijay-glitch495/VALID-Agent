@@ -1,0 +1,29 @@
+{
+  "trajectory_id": "21",
+  "failure_summary": "The User agent insisted for exchange of item on 'pending' item which is not valid, when assistant asked if it could instead modify (corresponds to the ground truth), the user agent said no.",
+  "failures": [
+    {
+      "failure_id": "11",
+      "step_number": 28,
+      "step_reason": "At step 28, the user agent insisted on exchange of an item in 'pending' status which is not valid according to domain policy, when assistant asked if it could instead modify (corresponds to the ground truth), the user agent said no.",
+      "failure_category": "Underspecified User Intent",
+      "category_reason": "The user agent's intent was wrong in the preceding steps, leading to an invalid request.",
+      "failed_agent": "User"
+    },
+    {
+      "failure_id": "12",
+      "step_number": 41,
+      "step_reason": "At step 41, the assistant did not explicitly ask for payment method from the user when modifying a pending order",
+      "failure_category": "Instruction Adherence Failure",
+      "category_reason": "The domain policy clearly states that before calling modify order on a pending order, the assistant must confirm payment method from the user.",
+      "failed_agent": "Assistant"
+    }
+  ],
+  "num_failures": 2,
+  "root_cause": {
+    "failure_id": "11",
+    "reason_for_root_cause": "The item should have been modified and not exchanged and exchange was not possible because of the order status. The agent did not recover from this error."
+  },
+  "root_cause_failure_id": "11",
+  "root_cause_reason": "The item should have been modified and not exchanged and exchange was not possible because of the order status. The agent did not recover from this error."
+}

@@ -1,0 +1,29 @@
+{
+  "trajectory_id": "74",
+  "failure_summary": "The user agent asked the assistant to cancel the order instead of modifying it contrary to the task instruction provided to the user agent.",
+  "failures": [
+    {
+      "failure_id": "29",
+      "step_number": 21,
+      "step_reason": "At step 21, the agent called exchange order items tool on an order which is still in pending status which is invalid.",
+      "failure_category": "Instruction Adherence Failure",
+      "category_reason": "Here, the agent called a tool with invalid arguments which led to an execution error.",
+      "failed_agent": "Assistant"
+    },
+    {
+      "failure_id": "30",
+      "step_number": 24,
+      "step_reason": "At step 24, the user agent asked the assistant to cancel the order instead of modifying it contrary to the task instruction provided to the user agent.",
+      "failure_category": "Underspecified User Intent",
+      "category_reason": "Here, the user agent made a wrong request which is not aligned with the task instruction.",
+      "failed_agent": "User"
+    }
+  ],
+  "num_failures": 2,
+  "root_cause": {
+    "failure_id": "29",
+    "reason_for_root_cause": "The assistant after step 21, realised that it cannot exchange items in a pending order and tried to recover by asking the user to modify the items in the order instead which corresponds to the ground truth. However, the user agent then asked to cancel the order instead of modifying it which led to incorrect final outcome."
+  },
+  "root_cause_failure_id": "29",
+  "root_cause_reason": "The assistant after step 21, realised that it cannot exchange items in a pending order and tried to recover by asking the user to modify the items in the order instead which corresponds to the ground truth. However, the user agent then asked to cancel the order instead of modifying it which led to incorrect final outcome."
+}

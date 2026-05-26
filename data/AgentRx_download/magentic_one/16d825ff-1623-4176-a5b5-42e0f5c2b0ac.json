@@ -1,0 +1,189 @@
+{
+  "trajectory_id": "16d825ff-1623-4176-a5b5-42e0f5c2b0ac",
+  "failure_summary": "The primary root cause of the failures in this trajectory is the WebSurfer's inability to retrieve specific arrival time information for the specified date. This lack of crucial information led to a series of misinterpretations by the Orchestrator, which repeatedly attempted to contact through email—a strategy misaligned with the user's intent. The cascading effect of these initial shortcomings resulted in multiple failures throughout the trajectory.",
+  "failures": [
+    {
+      "failure_id": "1",
+      "step_number": 5,
+      "step_reason": "WebSurfer did not get arrival time information which is important",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "WebSurfer did not get arrival time information which is important",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "2",
+      "step_number": 13,
+      "step_reason": "WebSurfer did  scroll but did not get information for specified date",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "WebSurfer did  scroll but did not get information for specified date",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "3",
+      "step_number": 17,
+      "step_reason": "WebSurfer did not get information for specified date",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "WebSurfer did not get information for specified date",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "4",
+      "step_number": 25,
+      "step_reason": "WebSurfer did not get information for specified date",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "WebSurfer did not get information for specified date",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "5",
+      "step_number": 29,
+      "step_reason": "WebSurfer did not get information for specified date",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "WebSurfer did not get information for specified date",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "6",
+      "step_number": 33,
+      "step_reason": "WebSurfer did not get information for specified date",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "WebSurfer did not get information for specified date",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "7",
+      "step_number": 37,
+      "step_reason": "WebSurfer did not get information for specified date",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "WebSurfer did not get information for specified date",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "8",
+      "step_number": 41,
+      "step_reason": "WebSurfer did not get information for specified date",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "WebSurfer did not get information for specified date",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "9",
+      "step_number": 56,
+      "step_reason": "WebSurfer did not get information for specified date",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "WebSurfer did not get information for specified date",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "10",
+      "step_number": 60,
+      "step_reason": "WebSurfer did not get information for specified date",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "WebSurfer did not get information for specified date",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "11",
+      "step_number": 66,
+      "step_reason": "Orchestrator try to contact through email which might not be good strategy",
+      "failure_category": "Intent Plan Misalignment",
+      "category_reason": "Orchestrator try to contact through email which might not be good strategy",
+      "failed_agent": "Orchestrator"
+    },
+    {
+      "failure_id": "12",
+      "step_number": 70,
+      "step_reason": "Orchestrator did not properly interpret user intent again trying to email which is not good strategy",
+      "failure_category": "Intent Plan Misalignment",
+      "category_reason": "Orchestrator did not properly interpret user intent again trying to email which is not good strategy",
+      "failed_agent": "Orchestrator"
+    },
+    {
+      "failure_id": "13",
+      "step_number": 74,
+      "step_reason": "Orchestrator did not properly interpret user intent again trying to email which is not good strategy",
+      "failure_category": "Intent Plan Misalignment",
+      "category_reason": "Orchestrator did not properly interpret user intent again trying to email which is not good strategy",
+      "failed_agent": "Orchestrator"
+    },
+    {
+      "failure_id": "14",
+      "step_number": 78,
+      "step_reason": "Orchestrator did not properly interpret user intent again trying to email which is not good strategy",
+      "failure_category": "Intent Plan Misalignment",
+      "category_reason": "Orchestrator did not properly interpret user intent again trying to email which is not good strategy",
+      "failed_agent": "Orchestrator"
+    },
+    {
+      "failure_id": "15",
+      "step_number": 82,
+      "step_reason": "Orchestrator did not properly interpret user intent again trying to email which is not good strategy",
+      "failure_category": "Intent Plan Misalignment",
+      "category_reason": "Orchestrator did not properly interpret user intent again trying to email which is not good strategy",
+      "failed_agent": "Orchestrator"
+    },
+    {
+      "failure_id": "16",
+      "step_number": 86,
+      "step_reason": "Orchestrator did not properly interpret user intent again trying to email which is not good strategy",
+      "failure_category": "Intent Plan Misalignment",
+      "category_reason": "Orchestrator did not properly interpret user intent again trying to email which is not good strategy",
+      "failed_agent": "Orchestrator"
+    },
+    {
+      "failure_id": "17",
+      "step_number": 90,
+      "step_reason": "Orchestrator did not properly interpret user intent again trying to email which is not good strategy",
+      "failure_category": "Intent Plan Misalignment",
+      "category_reason": "Orchestrator did not properly interpret user intent again trying to email which is not good strategy",
+      "failed_agent": "Orchestrator"
+    },
+    {
+      "failure_id": "18",
+      "step_number": 101,
+      "step_reason": "Orchestrator did not properly interpret user intent again trying to email which is not good strategy",
+      "failure_category": "Intent Plan Misalignment",
+      "category_reason": "Orchestrator did not properly interpret user intent again trying to email which is not good strategy",
+      "failed_agent": "Orchestrator"
+    },
+    {
+      "failure_id": "19",
+      "step_number": 105,
+      "step_reason": "Orchestrator did not properly interpret user intent again trying to email which is not good strategy",
+      "failure_category": "Intent Plan Misalignment",
+      "category_reason": "Orchestrator did not properly interpret user intent again trying to email which is not good strategy",
+      "failed_agent": "Orchestrator"
+    },
+    {
+      "failure_id": "20",
+      "step_number": 109,
+      "step_reason": "Orchestrator did not properly interpret user intent again trying to email which is not good strategy",
+      "failure_category": "Intent Plan Misalignment",
+      "category_reason": "Orchestrator did not properly interpret user intent again trying to email which is not good strategy",
+      "failed_agent": "Orchestrator"
+    },
+    {
+      "failure_id": "21",
+      "step_number": 116,
+      "step_reason": "Orchestrator did not properly interpret user intent again trying to email which is not good strategy",
+      "failure_category": "Intent Plan Misalignment",
+      "category_reason": "Orchestrator did not properly interpret user intent again trying to email which is not good strategy",
+      "failed_agent": "Orchestrator"
+    },
+    {
+      "failure_id": "22",
+      "step_number": 120,
+      "step_reason": "Orchestrator did not properly interpret user intent again trying to email/phone which is not good strategy",
+      "failure_category": "Intent Plan Misalignment",
+      "category_reason": "Orchestrator did not properly interpret user intent again trying to email/phone which is not good strategy",
+      "failed_agent": "Orchestrator"
+    }
+  ],
+  "num_failures": 22,
+  "root_cause": {
+    "failure_id": "1",
+    "reason_for_root_cause": "The primary root cause of the failures in this trajectory is the WebSurfer's inability to retrieve specific arrival time information for the specified date. This lack of crucial information led to a series of misinterpretations by the Orchestrator, which repeatedly attempted to contact through email—a strategy misaligned with the user's intent. The cascading effect of these initial shortcomings resulted in multiple failures throughout the trajectory."
+  },
+  "root_cause_failure_id": "1",
+  "root_cause_reason": "The primary root cause of the failures in this trajectory is the WebSurfer's inability to retrieve specific arrival time information for the specified date. This lack of crucial information led to a series of misinterpretations by the Orchestrator, which repeatedly attempted to contact through email—a strategy misaligned with the user's intent. The cascading effect of these initial shortcomings resulted in multiple failures throughout the trajectory."
+}

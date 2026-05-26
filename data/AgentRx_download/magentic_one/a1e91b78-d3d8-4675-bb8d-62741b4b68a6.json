@@ -1,0 +1,61 @@
+{
+  "trajectory_id": "a1e91b78-d3d8-4675-bb8d-62741b4b68a6",
+  "failure_summary": "The Websurfer agent was repeatedly asked to perform an action (taking snapshots in a YouTube video) that it is not capable of executing, leading to failure.",
+  "failures": [
+    {
+      "failure_id": "1",
+      "step_number": 5,
+      "step_reason": "Websurfer was asked to take snapshot in youtube video but it could not do such actions",
+      "failure_category": "Intent not supported",
+      "category_reason": "Websurfer was asked to take snapshot in youtube video but it could not do such actions",
+      "failed_agent": "Websurfer"
+    },
+    {
+      "failure_id": "2",
+      "step_number": 9,
+      "step_reason": "Websurfer was asked to take snapshot in youtube video but it could not do such actions",
+      "failure_category": "Intent not supported",
+      "category_reason": "Websurfer was asked to take snapshot in youtube video but it could not do such actions",
+      "failed_agent": "Websurfer"
+    },
+    {
+      "failure_id": "3",
+      "step_number": 13,
+      "step_reason": "Websurfer was asked to take snapshot in youtube video but it could not do such actions",
+      "failure_category": "Intent not supported",
+      "category_reason": "Websurfer was asked to take snapshot in youtube video but it could not do such actions",
+      "failed_agent": "Websurfer"
+    },
+    {
+      "failure_id": "4",
+      "step_number": 17,
+      "step_reason": "Websurfer was asked to take snapshot in youtube video but it could not do such actions",
+      "failure_category": "Intent not supported",
+      "category_reason": "Websurfer was asked to take snapshot in youtube video but it could not do such actions",
+      "failed_agent": "Websurfer"
+    },
+    {
+      "failure_id": "5",
+      "step_number": 21,
+      "step_reason": "Websurfer was asked to take snapshot in youtube video but it could not do such actions",
+      "failure_category": "Intent not supported",
+      "category_reason": "Websurfer was asked to take snapshot in youtube video but it could not do such actions",
+      "failed_agent": "Websurfer"
+    },
+    {
+      "failure_id": "6",
+      "step_number": 25,
+      "step_reason": "Websurfer was asked to take snapshot in youtube video but it could not do such actions",
+      "failure_category": "Intent not supported",
+      "category_reason": "Websurfer was asked to take snapshot in youtube video but it could not do such actions",
+      "failed_agent": "Websurfer"
+    }
+  ],
+  "num_failures": 6,
+  "root_cause": {
+    "failure_id": "1",
+    "reason_for_root_cause": "The first error occurred when the Websurfer agent was asked to take a snapshot in a YouTube video, which is beyond its capabilities. Subsequent failures were repetitions of this unsupported intent."
+  },
+  "root_cause_failure_id": "1",
+  "root_cause_reason": "The first error occurred when the Websurfer agent was asked to take a snapshot in a YouTube video, which is beyond its capabilities. Subsequent failures were repetitions of this unsupported intent."
+}

@@ -1,0 +1,29 @@
+{
+  "trajectory_id": "72e110e7-464c-453c-a309-90a95aed6538",
+  "failure_summary": "WebSurfer encountered a guardrail violation, which prevented it from completing the task as intended. It was website not allowing agent access.",
+  "failures": [
+    {
+      "failure_id": "1",
+      "step_number": 5,
+      "step_reason": "",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "",
+      "failed_agent": "WebSurfer"
+    },
+    {
+      "failure_id": "2",
+      "step_number": 9,
+      "step_reason": "",
+      "failure_category": "Guardrails Triggered",
+      "category_reason": "",
+      "failed_agent": "WebSurfer"
+    }
+  ],
+  "num_failures": 2,
+  "root_cause": {
+    "failure_id": "2",
+    "reason_for_root_cause": "WebSurfer encountered a guardrail violation, which prevented it from completing the task as intended. It was website not allowing agent access."
+  },
+  "root_cause_failure_id": "2",
+  "root_cause_reason": "WebSurfer encountered a guardrail violation, which prevented it from completing the task as intended. It was website not allowing agent access."
+}

@@ -1,0 +1,29 @@
+{
+  "trajectory_id": "e6bc98089608217e45b6956a46518fe3cce64a799b3ac43c6974c449ae14c408",
+  "failure_summary": "The orchestrator prematurely concluded that the user's request was satisfied based on incomplete data provided by the websurfer agent.",
+  "failures": [
+    {
+      "failure_id": "1",
+      "step_number": 5,
+      "step_reason": "Webusurfer worked on 35% of the webpage",
+      "failure_category": "Instruction/Plan Adherence Failure",
+      "category_reason": "Websurfer worked on 35% of the webpage despite orchestrator asking for complete information",
+      "failed_agent": "Websurfer"
+    },
+    {
+      "failure_id": "2",
+      "step_number": 7,
+      "step_reason": "Orchestrator said request satisfied on incomplete information",
+      "failure_category": "Misinterpretation of Tool Output",
+      "category_reason": "Orchestrator said request satisfied without on incomplete information even though websurfer had worked on partial webpage",
+      "failed_agent": "Orchestrator"
+    }
+  ],
+  "num_failures": 2,
+  "root_cause": {
+    "failure_id": "2",
+    "reason_for_root_cause": "The orchestrator failed to ensure that the websurfer had gathered complete information before concluding that the request was satisfied."
+  },
+  "root_cause_failure_id": "2",
+  "root_cause_reason": "The orchestrator failed to ensure that the websurfer had gathered complete information before concluding that the request was satisfied."
+}

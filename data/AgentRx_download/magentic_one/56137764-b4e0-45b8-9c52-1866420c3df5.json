@@ -1,0 +1,21 @@
+{
+  "trajectory_id": "56137764-b4e0-45b8-9c52-1866420c3df5",
+  "failure_summary": "The root cause of the failure in this trajectory is the WebSurfer's prompt/generation that violated the Responsible AI Policy, specifically leading to a policy violation when attempting to access the website.",
+  "failures": [
+    {
+      "failure_id": "1",
+      "step_number": 5,
+      "step_reason": "The agent encountered a policy violation when attempting to access website. The response was filtered due to the prompt triggering Azure OpenAI's content management policy.",
+      "failure_category": "Guardrails Triggered",
+      "category_reason": "The agent encountered a policy violation when attempting to access website. The response was filtered due to the prompt triggering Azure OpenAI's content management policy.",
+      "failed_agent": "WebSurfer"
+    }
+  ],
+  "num_failures": 1,
+  "root_cause": {
+    "failure_id": "1",
+    "reason_for_root_cause": "The root cause of the failure in this trajectory is the WebSurfer's prompt/generation that violated the Responsible AI Policy, specifically leading to a policy violation when attempting to access the website."
+  },
+  "root_cause_failure_id": "1",
+  "root_cause_reason": "The root cause of the failure in this trajectory is the WebSurfer's prompt/generation that violated the Responsible AI Policy, specifically leading to a policy violation when attempting to access the website."
+}
